@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fbf6ee"/>
+  <circle cx="300" cy="315" r="250" fill="#e3a1a1" opacity=".35"/>
+  <rect x="0" y="0" width="1200" height="14" fill="#1d1a1a"/><rect x="0" y="14" width="1200" height="5" fill="#e6cf94"/>
+  <rect x="0" y="611" width="1200" height="5" fill="#e6cf94"/><rect x="0" y="616" width="1200" height="14" fill="#1d1a1a"/>
+  <g transform="translate(115,125) scale(3.8)">
+    <circle cx="50" cy="50" r="48" fill="#1d1a1a" stroke="#e6cf94" stroke-width="3"/>
+    <polygon fill="#c9a24f" points="39.5,60.5 24.5,84.5 47,69.5"/>
+    <polygon fill="#c9a24f" points="60.5,60.5 75.5,84.5 53,69.5"/>
+    <polygon fill="#d98a8a" points="50,57.5 36.5,71 33.5,54.5"/>
+    <polygon fill="#e3a1a1" points="50,57.5 33.5,54.5 42.5,36.5"/>
+    <polygon fill="#d98a8a" points="50,57.5 42.5,36.5 50,27.5"/>
+    <polygon fill="#e3a1a1" points="50,57.5 50,27.5 57.5,36.5"/>
+    <polygon fill="#d98a8a" points="50,57.5 57.5,36.5 66.5,54.5"/>
+    <polygon fill="#e3a1a1" points="50,57.5 66.5,54.5 63.5,71"/>
+    <polygon fill="#d98a8a" points="50,57.5 63.5,71 36.5,71"/>
+    <polygon fill="#e6cf94" points="42.5,36.5 50,27.5 57.5,36.5"/>
+    <path d="M46.25 32Q47 21.5 29 15.5M53.75 32Q53 21.5 71 15.5" fill="none" stroke="#c9a24f" stroke-width="1.6" stroke-linecap="round"/>
+    <g stroke="#1d1a1a" stroke-opacity=".5" stroke-width=".5" fill="none">
+      <polygon points="36.5,71 33.5,54.5 42.5,36.5 50,27.5 57.5,36.5 66.5,54.5 63.5,71"/>
+      <path d="M50 57.5L36.5 71M50 57.5L33.5 54.5M50 57.5L42.5 36.5M50 57.5L50 27.5M50 57.5L57.5 36.5M50 57.5L66.5 54.5M50 57.5L63.5 71"/>
+    </g>
+    <g fill="#1d1a1a" stroke="#e6cf94" stroke-width=".5">
+      <circle cx="50" cy="57.5" r="1.2"/><circle cx="36.5" cy="71" r="1.1"/><circle cx="33.5" cy="54.5" r="1.1"/>
+      <circle cx="42.5" cy="36.5" r="1.1"/><circle cx="50" cy="27.5" r="1.1"/><circle cx="57.5" cy="36.5" r="1.1"/>
+      <circle cx="66.5" cy="54.5" r="1.1"/><circle cx="63.5" cy="71" r="1.1"/>
+    </g>
+    <circle cx="41.75" cy="48.5" r="3" fill="#fbf6ee"/><circle cx="41.75" cy="48.5" r="1.5" fill="#1d1a1a"/>
+    <circle cx="58.25" cy="48.5" r="3" fill="#fbf6ee"/><circle cx="58.25" cy="48.5" r="1.5" fill="#1d1a1a"/>
+  </g>
+  <text x="575" y="300" font-family="'Shippori Mincho','Noto Serif JP','Noto Serif',serif" font-weight="800" font-size="88" fill="#1d1a1a">Origamind</text>
+  <rect x="580" y="325" width="360" height="6" rx="3" fill="#e6cf94"/>
+  <text x="580" y="385" font-family="'Zen Maru Gothic','Noto Sans',sans-serif" font-size="34" fill="#2b2626">A mente que dobra o mundo:</text>
+  <text x="580" y="430" font-family="'Zen Maru Gothic','Noto Sans',sans-serif" font-size="34" fill="#2b2626">papel, calma e criatividade.</text>
+  <text x="580" y="520" font-family="'Zen Maru Gothic','Noto Sans',sans-serif" font-size="26" fill="#b8964a">Tsuru, animais, flora, estações e festivais</text>
+</svg>

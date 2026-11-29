@@ -1,0 +1,7 @@
+{
+  "nome": "Estrela de Natal",
+  "legenda": "Estrela modular para enfeitar a árvore ou a mesa da ceia.",
+  "imagens": ["img/placeholder.svg"],
+  "material": "8 tiras de papel vermelho/dourado, cola",
+  "categorias": ["festivais/natal", "3d", "estacoes/inverno"]
+}

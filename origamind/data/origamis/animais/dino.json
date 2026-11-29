@@ -1,0 +1,7 @@
+{
+  "nome": "Sapo Saltador",
+  "legenda": "Pressione a traseira e ele pula! Diversão garantida para todas as idades.",
+  "imagens": ["img/placeholder.svg"], // aqui deve ter as imagens do dino-1 e dino-2
+  "material": "Papel sulfite ou origami 15×15 cm",
+  "categorias": ["animais", "3d", "estacoes/verao"]
+}

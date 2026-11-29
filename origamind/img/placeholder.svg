@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Imagem provisória: substitua pelas fotos dos seus origamis (img/...) e atualize o JSON -->
+  <rect width="400" height="300" fill="#f6dcdc"/>
+  <polygon points="200,40 340,150 200,260 60,150" fill="#e3a1a1"/>
+  <polygon points="200,40 340,150 200,150" fill="#e6cf94"/>
+  <polygon points="200,260 60,150 200,150" fill="#d98a8a"/>
+  <polygon points="200,150 340,150 200,260" fill="#c97272"/>
+  <path d="M200 40V260M60 150H340" stroke="#1d1a1a" stroke-opacity=".35" stroke-width="1.5"/>
+  <text x="200" y="285" text-anchor="middle" font-family="serif" font-size="16" fill="#1d1a1a">Origamind · imagem provisória</text>
+</svg>

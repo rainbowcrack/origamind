@@ -1,0 +1,7 @@
+{
+  "nome": "Lanterna de Papel",
+  "legenda": "Lanternas guiam os espíritos dos antepassados durante o Bon Odori.",
+  "imagens": ["img/placeholder.svg"],
+  "material": "Papel vermelho A4, tesoura, cola, fio",
+  "categorias": ["festivais/bon-odori", "3d", "estacoes/verao"]
+}
