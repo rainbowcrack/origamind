@@ -1,0 +1,7 @@
+{
+  "nome": "Dino Rex",
+  "legenda": "Dinossauro Rex de pescoço longo dobrado em uma única folha de papel.",
+  "imagens": ["img/origamis/animais/dino-1.png", "img/origamis/animais/dino-2.png"],
+  "material": "Papel origami 15×15 cm com técnica wet folding (Akira Yoshizawa)",
+  "categorias": ["animais", "3d"]
+}

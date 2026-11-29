@@ -1,0 +1,20 @@
+[
+  {
+    "img": "img/origamis/home/africa-1.png",
+    "titulo": "Flor Africana",
+    "legenda": "Flora",
+    "link": "secao.html?s=flora"
+  },
+  {
+    "img": "img/origamis/home/boneca-home.png",
+    "titulo": "Ningyō",
+    "legenda": "Bonecas de papel",
+    "link": "secao.html?s=ningyo"
+  },
+  {
+    "img": "img/origamis/home/tsuru-mini-1.png",
+    "titulo": "Minis Tsuru",
+    "legenda": "Tsuru",
+    "link": "secao.html?s=tsuru"
+  }
+]

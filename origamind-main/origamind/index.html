@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Origamind — A arte de dobrar o papel</title>
+  <meta name="description" content="Origamind: divulgação de origamis por tsuru, animais, flora, estações, festivais e ningyō.">
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <link rel="apple-touch-icon" href="img/logo.png">
+
+  <!-- Pré-visualização ao compartilhar o link (WhatsApp, Instagram, Telegram, X...).
+       IMPORTANTE: troque https://SEU-DOMINIO.com pelo endereço real do site. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Origamind">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Origamind — A arte de dobrar o papel">
+  <meta property="og:description" content="A mente que dobra o mundo: origamis de tsuru, animais, flora, estações e festivais, com materiais e fotos.">
+  <meta property="og:image" content="https://SEU-DOMINIO.com/img/logo-share.png">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="Origamind: logo com cabeça de dragão de origami">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Origamind — A arte de dobrar o papel">
+  <meta name="twitter:description" content="A mente que dobra o mundo: origamis de tsuru, animais, flora, estações e festivais.">
+  <meta name="twitter:image" content="https://SEU-DOMINIO.com/img/logo-share.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <canvas id="dragon" aria-hidden="true"></canvas>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="hero">
+      <p class="kanji" aria-hidden="true">折</p>
+      <h1>Origamind</h1>
+      <p class="tagline">A mente que dobra o mundo: papel, calma e criatividade.</p>
+      <a class="btn" href="#ideia">Conhecer o projeto</a>
+    </section>
+
+    <section class="wrap" id="ideia">
+      <h2 class="title">A ideia do projeto</h2>
+      <div class="ideia">
+        <p>O <strong>Origamind</strong> nasceu para divulgar o origami como arte, meditação e cultura. Aqui você encontra modelos organizados por <strong>tsuru</strong>, <strong>animais</strong>, <strong>flora</strong>, <strong>estações</strong>, <strong>festivais</strong> e <strong>ningyō</strong>, cada um com legenda, fotos e a lista de materiais.</p>
+        <p>Role a página: um dragão de origami sobe acompanhando você. Em cada seção, clique na imagem para ver todas as fotos do modelo e use o aviãozinho para compartilhar.</p>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <h2 class="title">Destaques</h2>
+      <div id="home-carousel" class="carousel"></div>
+    </section>
+
+    <section class="wrap">
+      <h2 class="title">Explore as seções</h2>
+      <div id="home-sections" class="tiles"></div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/dragon.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "nome": "Tanzaku dos Desejos",
+  "legenda": "Tiras coloridas onde se escrevem desejos para pendurar no bambu do Tanabata.",
+  "imagens": ["img/placeholder.svg"],
+  "material": "Tiras de papel colorido, caneta, fio",
+  "categorias": ["festivais/tanabata-matsuri", "estacoes/verao"]
+}
